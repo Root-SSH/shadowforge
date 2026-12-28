@@ -599,7 +599,7 @@ export const OrchestratorView: React.FC = () => {
                         >
                           <div className="flex items-start justify-between gap-2">
                             <span className="font-cyber text-[11px] font-bold text-white break-words">{r.modeName}</span>
-                            <span className="text-[10px] font-mono uppercase flex-shrink-0 ${''}${STATUS_STYLES[r.status] || 'text-slate-400'}">
+                            <span className={`text-[10px] font-mono uppercase flex-shrink-0 ${STATUS_STYLES[r.status] || 'text-slate-400'}`}>
                               {r.status}
                             </span>
                           </div>
